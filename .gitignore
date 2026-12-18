@@ -1,0 +1,16 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.env
+.env.local
+.env.example
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.next/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
